@@ -1,0 +1,16 @@
+--[[ это модуль скрипт
+local function playerf (()
+    local player = game.Players.LocalPlayer
+    local character = Repeat wait() until Player.Character
+    local HumanoidRootPart = Character:WaitForChild('HumanoidRootPart')
+    local hrpCframe = HumanoidRootPart.CFrame
+end)
+]]
+--[[ этолокал скрипт
+local playerf = require(game.ReplicatedStorage.ModuleScript)
+while player do
+    if playerf(hrpCframe) ~= hrpCframe then
+        playerf(player):Kick('You moved!')
+    end
+end
+]]
